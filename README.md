@@ -380,9 +380,11 @@ Total incidents, claim amounts, preventable incident rate, and cargo damage cost
 **Benedicta Izegbue**
 Data Analyst | Power BI Developer | Business Intelligence Enthusiast
 
-•	🔗 LinkedIn - https://www.linkedin.com/in/benedicta-izegbue-b42198385/
+### 🔗 LinkedIn
+https://www.linkedin.com/in/benedicta-izegbue-b42198385/
 
-•	📧 Email - benedictaizegbue6@gmail.com
+### 📧 Email
+benedictaizegbue6@gmail.com
 
 ---
 

@@ -2,7 +2,7 @@
 
 ---
 
-## A Power BI Capstone Project by Benedicta Izegbue
+## A Power BI Project by Benedicta Izegbue
 
 ## 📌 Project Background
 The Logistics Operations Intelligence Analytics is a comprehensive Power BI analytics solution developed for a trucking and logistics company. The project provides end-to-end operational visibility across revenue performance, fleet utilization, route profitability, maintenance management, driver productivity, customer value, and safety risk analysis.
